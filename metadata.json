@@ -1,0 +1,6 @@
+{
+  "name": "净启 ClearStart",
+  "description": "面向 iOS 的源头阻断式去开屏与跳转广告配置工作台，支持导出原生 DNS 描述文件、主流代理重写模块与 Safari 内容拦截规则。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
