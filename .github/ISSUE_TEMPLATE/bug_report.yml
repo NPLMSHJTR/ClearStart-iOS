@@ -1,0 +1,30 @@
+name: 问题反馈 / 规则误伤
+description: 反馈规则误伤正常功能、导出文件语法错误或界面问题
+title: "[问题反馈] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: 问题类型
+      options:
+        - 规则误伤正常功能
+        - 导出的配置文件语法/导入异常
+        - 开屏广告仍然出现（已清缓存）
+        - 页面交互或显示问题
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: 使用的 iOS 版本与客户端
+      placeholder: 例如：iOS 18.2 · Surge 5 / Loon / 原生描述文件
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 复现步骤与具体规则
+      placeholder: 请说明受影响的 App、命中的规则名称或具体报错信息
+    validations:
+      required: true

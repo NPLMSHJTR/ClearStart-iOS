@@ -1,0 +1,45 @@
+name: 提交新拦截规则
+description: 反馈新的开屏广告、摇一摇跳转域名或 Safari 遮罩规则
+title: "[规则建议] "
+labels: ["rule"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: 目标 App 或广告 SDK 名称
+      placeholder: 例如：某阅读 App / 某广告联盟 SDK
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: 建议拦截层级
+      options:
+        - L1 DNS 源头拦截（独立广告/跳转域名）
+        - L2 HTTP 重写空响应（同域名开屏 API）
+        - L3 Safari 内容拦截（网页遮罩/唤端浮层）
+    validations:
+      required: true
+  - type: textarea
+    id: pattern
+    attributes:
+      label: 抓包域名、URL 正则或 CSS 选择器
+      placeholder: 例如：https://api.example.com/v1/splash
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: 推荐动作
+      options:
+        - reject（直接阻断）
+        - reject-dict（返回 {} 空字典，防白屏）
+        - reject-200（返回 200 空响应）
+        - css-hide（渲染前隐藏）
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: 兼容性说明与验证环境
+      description: 简述 iOS 版本、测试客户端（Surge / Loon / 圈 X / 小火箭 / 纯 DNS）以及是否影响主功能
