@@ -1,5 +1,9 @@
 # 净启 ClearStart
 
+[![CI](https://github.com/NPLMSHJTR/ClearStart-iOS/actions/workflows/ci.yml/badge.svg)](https://github.com/NPLMSHJTR/ClearStart-iOS/actions/workflows/ci.yml) [![Pages](https://github.com/NPLMSHJTR/ClearStart-iOS/actions/workflows/pages.yml/badge.svg)](https://nplmshjtr.github.io/ClearStart-iOS/)
+
+🌐 **在线工作台（纯前端离线可用，零后端）**：https://nplmshjtr.github.io/ClearStart-iOS/
+
 面向 iOS 的**源头阻断式**去开屏与跳转广告配置工作台。
 
 它不采用“等广告加载出来再自动点击跳过”的妥协方式，而是在 **DNS 解析层、HTTP/HTTPS 请求层与 Safari 渲染层**直接制止开屏与跳转广告发生，做到零闪现、极小体积、近乎零额外耗电，并可一键导出真正适用于 iOS 真机的配置文件。
@@ -79,6 +83,9 @@ npm run dev
 # 类型检查
 npm run lint
 
+# 运行编译器与匹配引擎单元测试
+npm test
+
 # 构建生产包（输出至 dist/）
 npm run build
 
@@ -92,7 +99,6 @@ npm run preview
 
 ```text
 ├── index.html                  # 页面入口、元信息与字体加载
-├── metadata.json               # 应用元数据
 ├── src/
 │   ├── App.tsx                 # 状态协调、本地持久化与视图切换
 │   ├── index.css               # Tailwind v4 样式与浅/深色主题配置
